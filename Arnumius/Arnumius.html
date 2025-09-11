@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Alondra Hernández">
+  <meta name="copyright" content="© 2025 Arnumius">
+  <title>ARNUMIUS</title>
+
+  <!-- Fuentes y iconos -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald|Open+Sans|Staatliches">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="CSS/arnumius.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="social-icons">
+      <a href="https://www.facebook.com/edhardy/?locale=es_LA"><i class="fa fa-facebook-official"></i></a>
+      <a href="https://www.instagram.com/edhardy_mx/?hl=es"><i class="fa fa-instagram"></i></a>
+      <a href="https://www.snapchat.com/@edhardyeurope?locale=es-MX"><i class="fa fa-snapchat"></i></a>
+      <a href="https://x.com/edhardy?lang=es"><i class="fa fa-twitter"></i></a>
+    </div>
+    <a href="https://edhardyoriginals.com/?srsltid=AfmBOopXTMi_b9yPT9nq6lbdTJC3oBl8Qm1BGxIetJHTb6UrWtgx-SQf" class="search"><i class="fa fa-search"></i></a>
+  </nav>
+
+  <!-- Header principal con carrusel -->
+  <header class="hero">
+    <div class="hero-carousel">
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <img src="img/Header.jpg" alt="Homvie portada">
+        <div class="hero-content">
+          <h1>A R N U M I U S</h1>
+          <h6 style="background-color: rgba(48, 46, 46, 0.5);">
+            Bienvenidos a <span>ARNUMIUS POPY'S FASHION</span>
+          </h6> 
+          <button onclick="toggleModal('subscribe')">CONTACTO</button>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <img src="img/Header 4.jpg" alt="Imagen 2">
+        <div class="hero-content">
+          <h1>Especial solo para ti</h1>
+          <h6 style="background: rgba(48, 46, 46, 0.5);">Ropa a tu medida</h6>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide">
+        <img src="img/Header 5.jpg" alt="Imagen 3">
+        <div class="hero-content">
+          <h1>Encuentra tu estilo</h1>
+          <h6 style="background: rgba(48, 46, 46, 0.5);">Vívelo con Arnumius</h6>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main class="content">
+    <!-- Blog posts -->
+    <section class="blog">
+      <article>
+        <h3 style="color:red">STREETWEAR Y2K</h3>
+        <h5>Miss Me-style pants <span>September 8th, 2025</span></h5>
+        <img src="img/Y2K Pants.jpg" alt="pants">
+        <p>¿Eres fan de MissMe? Esto es para ti...</p>
+        <div class="actions">
+          <button onclick="likeFunction(this)"><i class="fa fa-thumbs-up"></i> Like</button>
+          <button onclick="toggleComments('demo1')">Replies <span>1</span></button>
+        </div>
+        <div id="demo1" class="comments">
+          <p>Mochxita74: Justo estaba buscando unos jeans así, amo.</p>
+        </div>
+      </article>
+
+      <article>
+        <h3 style="color:red">FUR ACCESORIES</h3>
+        <h5>Delicious foor warmers <span>September 11th, 2025</span></h5>
+        <img src="img/model 1.jpg" alt="Delicious foot warmers">
+        <p>Siente tu lado salvaje con los calentadores más fashion...</p>
+        <div class="actions">
+          <button onclick="likeFunction(this)"><i class="fa fa-thumbs-up"></i> Like</button>
+          <button onclick="toggleComments('demo2')">Replies <span>2</span></button>
+        </div>
+        <div id="demo2" class="comments">
+          <p>Babbxxx: Tendrán disponibles en otros colores?</p>
+          <p>DZAngxl: NO PUEDO ESPERAAAAAR.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="card">
+        <img src="img/model 3.jpg" alt="Jane">
+        <h4 style="color:red" >Collabs</h4>
+        <p>¿Quieres ser parte de nuestro equipo de modelos?...</p>
+      </div>
+
+      <div class="card">
+        <h4 style="color:red">Subscribe</h4>
+        <input type="email" placeholder="Enter e-mail">
+        <button onclick="toggleModal('subscribe')">Subscribe</button>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Modal -->
+  <div id="subscribe" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="toggleModal('subscribe')">&times;</span>
+      <h2 style="color:red">SUBSCRIBE</h2>
+      <input type="email" placeholder="Enter e-mail">
+      <button onclick="toggleModal('subscribe')">Subscribe</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <button style="background-color: rgb(255, 255, 255)" onclick="scrollToTop()"><i style="color: rgb(255, 0, 0)" class="fa fa-arrow-up"></i> Reviewwww</button>
+    <p style="font-family: 'Open Sans', sans-serif;">ARNUMIUS POPY'S WORLD</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/arnumius.js"></script>
+</body>
+</html>
